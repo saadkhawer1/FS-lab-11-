@@ -1,0 +1,127 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e4e7f5;
+  border-top: 5px solid transparent;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(31, 35, 64, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* :hover cannot be written as an inline style, so this needs a CSS Module */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(55, 48, 163, 0.2);
+}
+
+.available {
+  border-top-color: #16a34a; /* green accent */
+}
+
+.unavailable {
+  border-top-color: #9ca3af; /* grey accent */
+  background: #f8f9fc;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.unavailable .avatar {
+  background: #9ca3af;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.role {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+.badge {
+  align-self: flex-start;
+  margin: 0 0 12px;
+  padding: 2px 12px;
+  background: #e5e7eb;
+  color: #4b5563;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.barTrack {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+}
+
+.unavailable .barFill {
+  background: #9ca3af;
+}
+
+.levelText {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.email {
+  margin: 4px 0 14px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.button {
+  margin-top: auto;
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4f46e5, #6d28d9);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+.button:hover {
+  filter: brightness(1.12);
+}
+
+.button:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+  filter: none;
+}
